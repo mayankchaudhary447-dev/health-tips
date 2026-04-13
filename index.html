@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health & Wellness Tips - Live Your Best Life</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding: 40px 0;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.4em;
+            opacity: 0.9;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .tip-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tip-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .tip-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .tip-card h2 {
+            color: #2d3436;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .tip-card p {
+            color: #636e72;
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        .tip-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .tip-list li {
+            padding: 10px 0;
+            padding-left: 25px;
+            position: relative;
+            font-size: 1.1em;
+        }
+
+        .tip-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #00b894;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        .cta-section {
+            text-align: center;
+            background: rgba(255,255,255,0.95);
+            padding: 50px 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #00b894, #00cec9);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            padding: 20px;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2em;
+            }
+            
+            .tips-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .tip-card {
+                padding: 20px;
+            }
+        }
+
+        .disclaimer {
+            background: rgba(255,193,7,0.1);
+            border-left: 4px solid #ff7675;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .disclaimer p {
+            font-size: 0.95em;
+            color: #d63031;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Health & Wellness Tips</h1>
+            <p class="subtitle">Simple, practical advice to help you thrive every day</p>
+        </header>
+
+        <div class="tips-grid">
+            <div class="tip-card">
+                <span class="tip-icon">🥗</span>
+                <h2>Nutrition Essentials</h2>
+                <ul class="tip-list">
+                    <li>Drink 8-10 glasses of water daily</li>
+                    <li>Eat a rainbow of fruits and vegetables</li>
+                    <li>Choose whole grains over refined carbs</li>
+                    <li>Include healthy fats (avocado, nuts, olive oil)</li>
+                    <li>Limit processed foods and added sugars</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <span class="tip-icon">🏃‍♀️</span>
+                <h2>Daily Movement</h2>
+                <ul class="tip-list">
+                    <li>Aim for 30 minutes of movement most days</li>
+                    <li>Take 10,000 steps or mix cardio + strength</li>
+                    <li>Try yoga or stretching 2-3 times weekly</li>
+                    <li>Stand and move every hour if desk-bound</li>
+                    <li>Find activities you genuinely enjoy</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <span class="tip-icon">😴</span>
+                <h2>Sleep Optimization</h2>
+                <ul class="tip-list">
+                    <li>Stick to consistent sleep/wake times</li>
+                    <li>Create a relaxing bedtime routine</li>
+                    <li>Avoid screens 1 hour before bed</li>
+                    <li>Keep bedroom cool, dark, and quiet</li>
+                    <li>Aim for 7-9 hours nightly</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <span class="tip-icon">🧠</span>
+                <h2>Mental Wellness</h2>
+                <ul class="tip-list">
+                    <li>Practice gratitude daily (3 things)</li>
+                    <li>Meditate or deep breathe 5-10 minutes</li>
+                    <li>Limit social media to 30 min/day</li>
+                    <li>Connect with loved ones regularly</li>
+                    <li>Journal your thoughts weekly</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <span class="tip-icon">💧</span>
+                <h2>Hydration & Detox</h2>
+                <ul class="tip-list">
+                    <li>Start day with lukewarm water</li>
+                    <li>Herbal teas count toward hydration</li>
+                    <li>Eat water-rich foods (cucumber, watermelon)</li>
+                    <li>Avoid sugary drinks and excess caffeine</li>
+                    <li>Monitor urine color (pale yellow = good)</li>
+                </ul>
+            </div>
+
+            <div class="tip-card">
+                <span class="tip-icon">☀️</span>
+                <h2>Sun & Nature</h2>
+                <ul class="tip-list">
+                    <li>Get 15-20 minutes of sunlight daily</li>
+                    <li>Spend time in green spaces weekly</li>
+                    <li>Walk barefoot on grass when possible</li>
+                    <li>Vitamin D from sun > supplements</li>
+                    <li>Nature reduces stress hormones</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Ready to Transform Your Health?</h2>
+            <p>Start with <strong>one small change today</strong> – consistency beats perfection!</p>
+            <a href="#top" class="cta-button">Back to Top</a>
+        </div>
+
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> This website provides general wellness information only. Always consult with a qualified healthcare professional before making significant changes to your diet, exercise routine, or lifestyle. Individual results may vary.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Health & Wellness Tips. Live healthier, happier, stronger. 🌱</p>
+        </footer>
+    </div>
+</body>
+</html>
